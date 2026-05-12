@@ -1,0 +1,36 @@
+registro = input("Digite seu nome: ")
+
+escolha= input ("digite um número: ")
+if escolha == 2:
+    print("segunda - deadpool")
+elif escolha == 3:
+    print("terça - procurando nemo")
+elif escolha == 4:
+    print("quarta - wolverine")
+elif escolha == 5 
+    print("quinta - homem aranha")
+elif escolha == 6
+    print("sexta - cinderela")
+else:
+    print("opção invalida")
+ 
+total = quantidade:
+precos = {1: 40.00, 2: 20.00, 3: 15.00}
+
+print("--- ESCOLHA O TIPO DE INGRESSO ---")
+print("1 - Inteira (R$ 40,00)")
+print("2 - Meia-entrada (R$ 20,00)")
+print("3 - Infantil (R$ 15,00)")
+ 
+ 
+ 
+ soma = num1 + num2
+
+    print("1 - Cartão de Crédito / 2 - PIX / 3 - Dinheiro")
+pagamento = input("Escolha a forma de pagamento: ")
+
+print(f"Compra confirmada!")
+print(f"Cliente: {nome}")
+print(f"Filme: {filme_escolhido}")
+print(f"Total: {quantidade} ingresso(s) - R$ {valor_total:.2f}")
+print("Bom filme!")
